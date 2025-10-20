@@ -1,0 +1,318 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\repository\\productservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:repository\\productservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\irepository\\iproductservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:irepository\\iproductservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\repository\\departmentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:repository\\departmentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\repository\\employeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:repository\\employeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\irepository\\iemployeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:irepository\\iemployeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\irepository\\idepartmentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:irepository\\idepartmentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|c:\\users\\beshoy\\source\\repos\\company management web api\\migrations\\20251017142246_intialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38F27247-FF02-4FB3-9F56-3DE538113905}|Company Management Web API.csproj|solutionrelative:migrations\\20251017142246_intialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IProductServices.cs",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\IRepository\\IProductServices.cs",
+              "RelativeDocumentMoniker": "IRepository\\IProductServices.cs",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\IRepository\\IProductServices.cs",
+              "RelativeToolTip": "IRepository\\IProductServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:27:09.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwC8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:05:29.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\models\\Employee.cs",
+              "RelativeDocumentMoniker": "models\\Employee.cs",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\models\\Employee.cs",
+              "RelativeToolTip": "models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:14:34.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAIwFwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T15:52:49.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductServices.cs",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Repository\\ProductServices.cs",
+              "RelativeDocumentMoniker": "Repository\\ProductServices.cs",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Repository\\ProductServices.cs",
+              "RelativeToolTip": "Repository\\ProductServices.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:27:44.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\models\\Product.cs",
+              "RelativeDocumentMoniker": "models\\Product.cs",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\models\\Product.cs",
+              "RelativeToolTip": "models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:14:49.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAQwGcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T15:52:31.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T15:51:50.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-17T14:08:43.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DepartmentServices.cs",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Repository\\DepartmentServices.cs",
+              "RelativeDocumentMoniker": "Repository\\DepartmentServices.cs",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Repository\\DepartmentServices.cs",
+              "RelativeToolTip": "Repository\\DepartmentServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:26:05.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IDepartmentServices.cs",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\IRepository\\IDepartmentServices.cs",
+              "RelativeDocumentMoniker": "IRepository\\IDepartmentServices.cs",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\IRepository\\IDepartmentServices.cs",
+              "RelativeToolTip": "IRepository\\IDepartmentServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:25:49.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeServices.cs",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Repository\\EmployeeServices.cs",
+              "RelativeDocumentMoniker": "Repository\\EmployeeServices.cs",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Repository\\EmployeeServices.cs",
+              "RelativeToolTip": "Repository\\EmployeeServices.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:26:39.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IEmployeeServices.cs",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\IRepository\\IEmployeeServices.cs",
+              "RelativeDocumentMoniker": "IRepository\\IEmployeeServices.cs",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\IRepository\\IEmployeeServices.cs",
+              "RelativeToolTip": "IRepository\\IEmployeeServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:26:24.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\models\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "models\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\models\\ApplicationDBContext.cs",
+              "RelativeToolTip": "models\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:06:19.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251017142246_intialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Migrations\\20251017142246_intialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251017142246_intialCreate.cs",
+              "ToolTip": "C:\\Users\\beshoy\\source\\repos\\Company Management Web API\\Migrations\\20251017142246_intialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251017142246_intialCreate.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:22:46.694Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
